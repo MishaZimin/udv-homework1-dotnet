@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="AnketaFinal.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:components="clr-namespace:AnketaFinal.Components"
+             Title="Анкета">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30">
+
+            <components:FormInput x:Name="LastNameInput"
+                                Label="Фамилия"
+                                Placeholder="Введите фамилию" />
+            
+            <components:FormInput x:Name="FirstNameInput"
+                                Label="Имя"
+                                Placeholder="Введите имя" />
+            
+            <components:FormInput x:Name="MiddleNameInput"
+                                Label="Отчество"
+                                Placeholder="Введите отчество" />
+            
+            <components:AgeSlider x:Name="AgeInput" />
+            
+            <components:PhoneInput x:Name="PhoneInput" />
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Пол" FontSize="16"/>
+                <HorizontalStackLayout Spacing="20">
+                    <HorizontalStackLayout Spacing="5">
+                        <RadioButton x:Name="MaleRadio" IsChecked="True" />
+                        <Label Text="Мужской" VerticalOptions="Center">
+                            <Label.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnMaleTapped" />
+                            </Label.GestureRecognizers>
+                        </Label>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout Spacing="5">
+                        <RadioButton x:Name="FemaleRadio" />
+                        <Label Text="Женский" VerticalOptions="Center">
+                            <Label.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnFemaleTapped" />
+                            </Label.GestureRecognizers>
+                        </Label>
+                    </HorizontalStackLayout>
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="8">
+                <HorizontalStackLayout Spacing="10">
+                    <Switch x:Name="AgreeSwitch" />
+                    <Label Text="Согласен с условиями" VerticalOptions="Center" />
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+            <Button x:Name="SubmitButton" Text="Отправить" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
