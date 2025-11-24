@@ -1,0 +1,31 @@
+## .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## MAUI specific
+**/Resources/Raw/**
+**/Platforms/**/*.csproj
+**/Platforms/**/*.props
+**/Platforms/**/*.targets
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## VS
+.vs/
